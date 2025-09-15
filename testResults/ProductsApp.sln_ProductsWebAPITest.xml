@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="8d714838-f329-49c0-bf7e-7f17ce32fe15" name="@ip-10-0-44-158 2025-09-15 08:18:23" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2025-09-15T08:18:23.8667001+00:00" queuing="2025-09-15T08:18:23.8667002+00:00" start="2025-09-15T08:18:23.0880915+00:00" finish="2025-09-15T08:18:23.9073971+00:00" />
+  <TestSettings name="default" id="260e653b-8a9f-46a7-9e70-c6db368cec0e">
+    <Deployment runDeploymentRoot="_ip-10-0-44-158_2025-09-15_08_18_23" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="f14889c0-4d44-4754-b041-8869fa778703" testId="f16c4ac9-67d0-f735-9356-6a013866bdb4" testName="CreateProduct_WithNullProduct_ReturnsBadRequest" computerName="ip-10-0-44-158" duration="00:00:00.0001688" startTime="2025-09-15T08:18:23.7767750+00:00" endTime="2025-09-15T08:18:23.7770146+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f14889c0-4d44-4754-b041-8869fa778703" />
+    <UnitTestResult executionId="f7166af6-6453-445b-af73-5606bd3e727d" testId="824336c3-342a-ddaf-2c23-2d4c6ba58858" testName="ListProducts_ReturnsOkResultWithProducts" computerName="ip-10-0-44-158" duration="00:00:00.0121347" startTime="2025-09-15T08:18:23.7486455+00:00" endTime="2025-09-15T08:18:23.7608915+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f7166af6-6453-445b-af73-5606bd3e727d" />
+    <UnitTestResult executionId="f127cd74-71be-44df-982b-10321d74e990" testId="0619576f-e30d-c6b9-d2f9-f98ed82d69cf" testName="UpdateProduct_WithValidProduct_ReturnsOkResult" computerName="ip-10-0-44-158" duration="00:00:00.0035208" startTime="2025-09-15T08:18:23.8124043+00:00" endTime="2025-09-15T08:18:23.8160154+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f127cd74-71be-44df-982b-10321d74e990" />
+    <UnitTestResult executionId="f09d135c-5c10-45ce-87a4-4a9770b31202" testId="3a43219f-9b3e-fd4f-27da-76ee4bd73f3e" testName="GetProduct_WithInvalidId_ReturnsBadRequest" computerName="ip-10-0-44-158" duration="00:00:00.0006577" startTime="2025-09-15T08:18:23.7664598+00:00" endTime="2025-09-15T08:18:23.7671983+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f09d135c-5c10-45ce-87a4-4a9770b31202" />
+    <UnitTestResult executionId="b9668721-fe04-4c66-a286-b29ba67cb98d" testId="5039ff76-38d9-4af5-b730-d800114bfc4d" testName="Constructor_WithValidService_CreatesController" computerName="ip-10-0-44-158" duration="00:00:00.0596282" startTime="2025-09-15T08:18:23.6627490+00:00" endTime="2025-09-15T08:18:23.7405513+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b9668721-fe04-4c66-a286-b29ba67cb98d" />
+    <UnitTestResult executionId="ca9bb26a-a3bf-40bf-bc8a-bf0995da35be" testId="d85f7934-b08a-6099-d8dd-f11c5ee80c7b" testName="GetProduct_WithValidId_ReturnsOkResult" computerName="ip-10-0-44-158" duration="00:00:00.0043756" startTime="2025-09-15T08:18:23.7619630+00:00" endTime="2025-09-15T08:18:23.7664207+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ca9bb26a-a3bf-40bf-bc8a-bf0995da35be" />
+    <UnitTestResult executionId="762c1fe0-419c-4367-b0ce-93ab234a4f65" testId="b8e78a98-a0b3-34cb-f339-5139beb26e49" testName="ListProducts_WhenExceptionOccurs_ReturnsInternalServerError" computerName="ip-10-0-44-158" duration="00:00:00.0008659" startTime="2025-09-15T08:18:23.7609443+00:00" endTime="2025-09-15T08:18:23.7618994+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="762c1fe0-419c-4367-b0ce-93ab234a4f65" />
+    <UnitTestResult executionId="9c0a99dd-28dc-4df1-8a8f-d52b7180eb36" testId="a01d253d-50e5-5694-06a2-afd038d8d55c" testName="CreateProduct_WithValidProduct_ReturnsCreatedResult" computerName="ip-10-0-44-158" duration="00:00:00.0086309" startTime="2025-09-15T08:18:23.7680143+00:00" endTime="2025-09-15T08:18:23.7767375+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9c0a99dd-28dc-4df1-8a8f-d52b7180eb36" />
+    <UnitTestResult executionId="2598570a-1836-44a1-9ca3-762fa6c8456b" testId="60ee6d5c-d14a-92e8-36d5-ab2399d7a75c" testName="DeleteProduct_WithValidId_ReturnsOkResult" computerName="ip-10-0-44-158" duration="00:00:00.0008989" startTime="2025-09-15T08:18:23.8160535+00:00" endTime="2025-09-15T08:18:23.8184930+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2598570a-1836-44a1-9ca3-762fa6c8456b" />
+    <UnitTestResult executionId="d8e66307-7550-4e02-8b0c-0e55984b1a5b" testId="28c1d932-7d90-f5e4-ad21-bfa77c6d4ac0" testName="Constructor_WithNullService_ThrowsArgumentNullException" computerName="ip-10-0-44-158" duration="00:00:00.0021448" startTime="2025-09-15T08:18:23.7454674+00:00" endTime="2025-09-15T08:18:23.7483263+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d8e66307-7550-4e02-8b0c-0e55984b1a5b" />
+    <UnitTestResult executionId="878369b3-f7ac-44e2-ac42-0a29e6f3266e" testId="96d05c45-1e80-db42-6edb-851e29994915" testName="GetProduct_WithNonexistentId_ReturnsNotFound" computerName="ip-10-0-44-158" duration="00:00:00.0006031" startTime="2025-09-15T08:18:23.7672476+00:00" endTime="2025-09-15T08:18:23.7679749+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="878369b3-f7ac-44e2-ac42-0a29e6f3266e" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="ListProducts_ReturnsOkResultWithProducts" storage="/tmp/tempfspartition/qnettransformartifacts/midtransformcode/transformedcode/sourcecode/productswebapitest/bin/debug/net8.0/productswebapitest.dll" id="824336c3-342a-ddaf-2c23-2d4c6ba58858">
+      <Execution id="f7166af6-6453-445b-af73-5606bd3e727d" />
+      <TestMethod codeBase="/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/ProductsWebAPITest/bin/Debug/net8.0/ProductsWebAPITest.dll" adapterTypeName="executor://mstestadapter/v2" className="ProductsApp.Tests.Controllers.ProductsControllerTests" name="ListProducts_ReturnsOkResultWithProducts" />
+    </UnitTest>
+    <UnitTest name="CreateProduct_WithValidProduct_ReturnsCreatedResult" storage="/tmp/tempfspartition/qnettransformartifacts/midtransformcode/transformedcode/sourcecode/productswebapitest/bin/debug/net8.0/productswebapitest.dll" id="a01d253d-50e5-5694-06a2-afd038d8d55c">
+      <Execution id="9c0a99dd-28dc-4df1-8a8f-d52b7180eb36" />
+      <TestMethod codeBase="/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/ProductsWebAPITest/bin/Debug/net8.0/ProductsWebAPITest.dll" adapterTypeName="executor://mstestadapter/v2" className="ProductsApp.Tests.Controllers.ProductsControllerTests" name="CreateProduct_WithValidProduct_ReturnsCreatedResult" />
+    </UnitTest>
+    <UnitTest name="DeleteProduct_WithValidId_ReturnsOkResult" storage="/tmp/tempfspartition/qnettransformartifacts/midtransformcode/transformedcode/sourcecode/productswebapitest/bin/debug/net8.0/productswebapitest.dll" id="60ee6d5c-d14a-92e8-36d5-ab2399d7a75c">
+      <Execution id="2598570a-1836-44a1-9ca3-762fa6c8456b" />
+      <TestMethod codeBase="/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/ProductsWebAPITest/bin/Debug/net8.0/ProductsWebAPITest.dll" adapterTypeName="executor://mstestadapter/v2" className="ProductsApp.Tests.Controllers.ProductsControllerTests" name="DeleteProduct_WithValidId_ReturnsOkResult" />
+    </UnitTest>
+    <UnitTest name="Constructor_WithNullService_ThrowsArgumentNullException" storage="/tmp/tempfspartition/qnettransformartifacts/midtransformcode/transformedcode/sourcecode/productswebapitest/bin/debug/net8.0/productswebapitest.dll" id="28c1d932-7d90-f5e4-ad21-bfa77c6d4ac0">
+      <Execution id="d8e66307-7550-4e02-8b0c-0e55984b1a5b" />
+      <TestMethod codeBase="/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/ProductsWebAPITest/bin/Debug/net8.0/ProductsWebAPITest.dll" adapterTypeName="executor://mstestadapter/v2" className="ProductsApp.Tests.Controllers.ProductsControllerTests" name="Constructor_WithNullService_ThrowsArgumentNullException" />
+    </UnitTest>
+    <UnitTest name="GetProduct_WithNonexistentId_ReturnsNotFound" storage="/tmp/tempfspartition/qnettransformartifacts/midtransformcode/transformedcode/sourcecode/productswebapitest/bin/debug/net8.0/productswebapitest.dll" id="96d05c45-1e80-db42-6edb-851e29994915">
+      <Execution id="878369b3-f7ac-44e2-ac42-0a29e6f3266e" />
+      <TestMethod codeBase="/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/ProductsWebAPITest/bin/Debug/net8.0/ProductsWebAPITest.dll" adapterTypeName="executor://mstestadapter/v2" className="ProductsApp.Tests.Controllers.ProductsControllerTests" name="GetProduct_WithNonexistentId_ReturnsNotFound" />
+    </UnitTest>
+    <UnitTest name="CreateProduct_WithNullProduct_ReturnsBadRequest" storage="/tmp/tempfspartition/qnettransformartifacts/midtransformcode/transformedcode/sourcecode/productswebapitest/bin/debug/net8.0/productswebapitest.dll" id="f16c4ac9-67d0-f735-9356-6a013866bdb4">
+      <Execution id="f14889c0-4d44-4754-b041-8869fa778703" />
+      <TestMethod codeBase="/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/ProductsWebAPITest/bin/Debug/net8.0/ProductsWebAPITest.dll" adapterTypeName="executor://mstestadapter/v2" className="ProductsApp.Tests.Controllers.ProductsControllerTests" name="CreateProduct_WithNullProduct_ReturnsBadRequest" />
+    </UnitTest>
+    <UnitTest name="ListProducts_WhenExceptionOccurs_ReturnsInternalServerError" storage="/tmp/tempfspartition/qnettransformartifacts/midtransformcode/transformedcode/sourcecode/productswebapitest/bin/debug/net8.0/productswebapitest.dll" id="b8e78a98-a0b3-34cb-f339-5139beb26e49">
+      <Execution id="762c1fe0-419c-4367-b0ce-93ab234a4f65" />
+      <TestMethod codeBase="/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/ProductsWebAPITest/bin/Debug/net8.0/ProductsWebAPITest.dll" adapterTypeName="executor://mstestadapter/v2" className="ProductsApp.Tests.Controllers.ProductsControllerTests" name="ListProducts_WhenExceptionOccurs_ReturnsInternalServerError" />
+    </UnitTest>
+    <UnitTest name="UpdateProduct_WithValidProduct_ReturnsOkResult" storage="/tmp/tempfspartition/qnettransformartifacts/midtransformcode/transformedcode/sourcecode/productswebapitest/bin/debug/net8.0/productswebapitest.dll" id="0619576f-e30d-c6b9-d2f9-f98ed82d69cf">
+      <Execution id="f127cd74-71be-44df-982b-10321d74e990" />
+      <TestMethod codeBase="/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/ProductsWebAPITest/bin/Debug/net8.0/ProductsWebAPITest.dll" adapterTypeName="executor://mstestadapter/v2" className="ProductsApp.Tests.Controllers.ProductsControllerTests" name="UpdateProduct_WithValidProduct_ReturnsOkResult" />
+    </UnitTest>
+    <UnitTest name="GetProduct_WithInvalidId_ReturnsBadRequest" storage="/tmp/tempfspartition/qnettransformartifacts/midtransformcode/transformedcode/sourcecode/productswebapitest/bin/debug/net8.0/productswebapitest.dll" id="3a43219f-9b3e-fd4f-27da-76ee4bd73f3e">
+      <Execution id="f09d135c-5c10-45ce-87a4-4a9770b31202" />
+      <TestMethod codeBase="/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/ProductsWebAPITest/bin/Debug/net8.0/ProductsWebAPITest.dll" adapterTypeName="executor://mstestadapter/v2" className="ProductsApp.Tests.Controllers.ProductsControllerTests" name="GetProduct_WithInvalidId_ReturnsBadRequest" />
+    </UnitTest>
+    <UnitTest name="GetProduct_WithValidId_ReturnsOkResult" storage="/tmp/tempfspartition/qnettransformartifacts/midtransformcode/transformedcode/sourcecode/productswebapitest/bin/debug/net8.0/productswebapitest.dll" id="d85f7934-b08a-6099-d8dd-f11c5ee80c7b">
+      <Execution id="ca9bb26a-a3bf-40bf-bc8a-bf0995da35be" />
+      <TestMethod codeBase="/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/ProductsWebAPITest/bin/Debug/net8.0/ProductsWebAPITest.dll" adapterTypeName="executor://mstestadapter/v2" className="ProductsApp.Tests.Controllers.ProductsControllerTests" name="GetProduct_WithValidId_ReturnsOkResult" />
+    </UnitTest>
+    <UnitTest name="Constructor_WithValidService_CreatesController" storage="/tmp/tempfspartition/qnettransformartifacts/midtransformcode/transformedcode/sourcecode/productswebapitest/bin/debug/net8.0/productswebapitest.dll" id="5039ff76-38d9-4af5-b730-d800114bfc4d">
+      <Execution id="b9668721-fe04-4c66-a286-b29ba67cb98d" />
+      <TestMethod codeBase="/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/ProductsWebAPITest/bin/Debug/net8.0/ProductsWebAPITest.dll" adapterTypeName="executor://mstestadapter/v2" className="ProductsApp.Tests.Controllers.ProductsControllerTests" name="Constructor_WithValidService_CreatesController" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="f16c4ac9-67d0-f735-9356-6a013866bdb4" executionId="f14889c0-4d44-4754-b041-8869fa778703" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="824336c3-342a-ddaf-2c23-2d4c6ba58858" executionId="f7166af6-6453-445b-af73-5606bd3e727d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0619576f-e30d-c6b9-d2f9-f98ed82d69cf" executionId="f127cd74-71be-44df-982b-10321d74e990" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3a43219f-9b3e-fd4f-27da-76ee4bd73f3e" executionId="f09d135c-5c10-45ce-87a4-4a9770b31202" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5039ff76-38d9-4af5-b730-d800114bfc4d" executionId="b9668721-fe04-4c66-a286-b29ba67cb98d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d85f7934-b08a-6099-d8dd-f11c5ee80c7b" executionId="ca9bb26a-a3bf-40bf-bc8a-bf0995da35be" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b8e78a98-a0b3-34cb-f339-5139beb26e49" executionId="762c1fe0-419c-4367-b0ce-93ab234a4f65" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a01d253d-50e5-5694-06a2-afd038d8d55c" executionId="9c0a99dd-28dc-4df1-8a8f-d52b7180eb36" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="60ee6d5c-d14a-92e8-36d5-ab2399d7a75c" executionId="2598570a-1836-44a1-9ca3-762fa6c8456b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="28c1d932-7d90-f5e4-ad21-bfa77c6d4ac0" executionId="d8e66307-7550-4e02-8b0c-0e55984b1a5b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="96d05c45-1e80-db42-6edb-851e29994915" executionId="878369b3-f7ac-44e2-ac42-0a29e6f3266e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="11" executed="11" passed="11" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+  </ResultSummary>
+</TestRun>
